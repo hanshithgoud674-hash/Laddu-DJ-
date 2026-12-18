@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Laddu DJ</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, black, purple);
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: yellow;
+            font-size: 45px;
+        }
+
+        h2 {
+            color: pink;
+        }
+
+        .box {
+            background: #222;
+            padding: 25px;
+            margin: 30px;
+            border-radius: 15px;
+        }
+
+        button {
+            background: orange;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎧 LADDU DJ 🎧</h1>
+
+    <h2>Welcome to the World of Music!</h2>
+
+    <div class="box">
+        <h2>Feel the Music 🎶</h2>
+        <p>Enjoy DJ music, dancing and entertainment!</p>
+
+        <button>Let's Dance</button>
+    </div>
+
+    <h2>🔥 Music | Dance | Celebration 🔥</h2>
+
+    <p>Contact us for DJ bookings!</p>
+
+    <p>Email: laddu@gmail.com</p>
+
+</body>
+</html>
